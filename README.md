@@ -10,13 +10,13 @@ Fast, minimal, extensible task runner built with Node.js. Run tasks, JavaScript 
 - ⚡ **Fast** — lightweight CLI with no heavy dependencies
 - 📦 **Task system** — register tasks as `tasks/<name>.js` exporting a `run()` function
 - 📄 **Run files** — execute any `.js` file in the project folder with `hrrun file <file>`
-- 🚀 **Startup script** — `hrrun start` runs `start.js` on boot
+- 🚀 **Startup script** — `hrrun start` runs `start.js` when you run it
 - 🔧 **Extensible** — add your own commands in `bin/hrrun.js`
 
 ## Installation
 
 ```bash
-git clone https://github.com/<your-username>/hrrun.git
+git clone https://github.com/harshrajnda234-alt/hrrun.git
 cd hrrun
 npm install
 ```
